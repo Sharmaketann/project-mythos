@@ -1,17 +1,17 @@
 import "./index.css";
 import { Composition } from "remotion";
-import { MyComposition } from "./Composition";
+import { LeverageInfoGraphic } from "./LeverageInfoGraphic";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Composition
-        id="MyComp"
-        component={MyComposition}
-        durationInFrames={60}
+        id="LeveragePost"
+        component={LeverageInfoGraphic}
+        durationInFrames={1}
         fps={30}
-        width={1280}
-        height={720}
+        width={1080}
+        height={1400}
       />
     </>
   );
